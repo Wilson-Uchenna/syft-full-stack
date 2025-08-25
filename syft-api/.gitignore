@@ -1,0 +1,13 @@
+
+.elasticbeanstalk/app_versions/
+!.elasticbeanstalk/config.yml
+# .gitignore
+node_modules
+.env
+*.log
+test
+
+# Elastic Beanstalk Files
+!.elasticbeanstalk/config.yml
+!.elasticbeanstalk/*.cfg.yml
+!.elasticbeanstalk/*.global.yml
