@@ -34,7 +34,6 @@ import { V0_FEED_MODELS, V0_USER_MODELS } from "./controllers/v0/model.index";
   // worry about the complexities of CORS.
   app.use(
     cors({
-      origin: "*",
       allowedHeaders: [
         "Origin",
         "X-Requested-With",
@@ -46,7 +45,9 @@ import { V0_FEED_MODELS, V0_USER_MODELS } from "./controllers/v0/model.index";
         "Access-Control-Allow-Headers",
         "Access-Control-Allow-Methods",
       ],
-      methods: "GET,HEAD,OPTIONS,PUT,PATCH,POST,DELETE" 
+      methods: "GET,HEAD,OPTIONS,PUT,PATCH,POST,DELETE",
+      
+      origin: "*",
     })
   );
 
